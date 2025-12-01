@@ -1,0 +1,6 @@
+@BE_Portal_CK_HostAddress = http://localhost:5160
+
+GET {{BE_Portal_CK_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

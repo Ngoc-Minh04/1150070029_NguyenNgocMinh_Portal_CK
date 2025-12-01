@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CK Cosmetics - Trang chủ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="#">CK Cosmetics</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Trang chủ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Sản phẩm</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cart.html">Giỏ hàng</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="orders.html">Đơn hàng</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="profile.html">Hồ sơ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="messages.html">Hỗ trợ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a id="adminLink" class="nav-link d-none" href="admin-dashboard.html">Quản trị</a>
+                    </li>
+                </ul>
+                <div class="d-flex gap-2">
+                    <a id="btnLogin" href="login.html" class="btn btn-outline-primary btn-sm">Đăng nhập</a>
+                    <a id="btnRegister" href="register.html" class="btn btn-primary btn-sm">Đăng ký</a>
+                    <button id="btnUser" class="btn btn-outline-secondary btn-sm d-none"></button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-5 hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h1 class="display-5 fw-bold text-dark mb-3">
+                        Cửa hàng mỹ phẩm trực tuyến
+                    </h1>
+                    <p class="lead text-muted mb-4">
+                        Khám phá những sản phẩm chăm sóc da, trang điểm cao cấp với trải nghiệm mua sắm hiện đại, tiện lợi.
+                    </p>
+                    <a href="products.html" class="btn btn-primary btn-lg px-4 me-2">Mua sắm ngay</a>
+                    <a href="#featured" class="btn btn-outline-primary btn-lg px-4">Xem sản phẩm nổi bật</a>
+                </div>
+                <div class="col-md-6 text-center">
+                    <img src="https://images.pexels.com/photos/3738371/pexels-photo-3738371.jpeg?auto=compress&cs=tinysrgb&w=800"
+                        class="img-fluid rounded-4 shadow-sm" alt="Mỹ phẩm" />
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="py-5">
+        <section id="featured" class="container mb-5">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h2 class="h4 fw-bold text-dark mb-0">Sản phẩm nổi bật</h2>
+                <a href="products.html" class="text-decoration-none">Xem tất cả</a>
+            </div>
+            <div id="featuredProducts" class="row g-4">
+                <!-- Render bằng JS -->
+            </div>
+        </section>
+
+        <section id="new-products" class="container">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h2 class="h4 fw-bold text-dark mb-0">Sản phẩm mới</h2>
+            </div>
+            <div id="newProducts" class="row g-4">
+                <!-- Render bằng JS -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-white border-top py-4 mt-5">
+        <div class="container text-center text-muted small">
+            &copy; 2025 CK Cosmetics. Bài tập ASP.NET Core Web API &amp; Axios.
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/home.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
+
+
